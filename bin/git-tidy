@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Delete local branches (and their worktrees) whose upstream is gone.
+
+set -euo pipefail
+
+git fetch --prune origin
+git worktree prune
+
+main=$(git worktree list --porcelain | sed -n '1s/^worktree //p')
+here=$(git rev-parse --show-toplevel)
+
+# Unit separator, so empty fields don't collapse the way tabs would.
+git for-each-ref --format='%(refname:short)%1f%(upstream:track)%1f%(worktreepath)' refs/heads |
+while IFS=$'\037' read -r branch track worktree; do
+  [ "$track" = '[gone]' ] || continue
+
+  if [ -n "$worktree" ]; then
+    if [ "$worktree" = "$main" ] || [ "$worktree" = "$here" ]; then
+      echo "git-tidy: skipping $branch, checked out in $worktree" >&2
+      continue
+    fi
+    # No --force: leave dirty worktrees (and their branches) alone.
+    git worktree remove "$worktree" || continue
+  fi
+
+  git branch -D "$branch"
+done
