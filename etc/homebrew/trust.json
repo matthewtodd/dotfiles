@@ -1,5 +1,6 @@
 {
   "trustedtaps": [
+    "/opt/stripe/homebrew_taps/stripe-internal/tap",
     "hashicorp/tap",
     "itouuuuuuuuu/tap"
   ]
