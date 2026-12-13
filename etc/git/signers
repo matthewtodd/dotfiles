@@ -12,7 +12,7 @@ mt@bridge.xyz sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29
 mt@bridge.xyz ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB6uDiC18ol1wwsLSTV5LP0tueUJPGrw8fJn6NCgOGWM
 
 # 2026-05-23
-matthew@matthewtodd.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPasLaMDtKlAITq3QYQL0HJS6DmPjNht/MDcJ62GomPK
+matthew@matthewtodd.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPasLaMDtKlAITq3QYQL0HJS6DmPjNht/MDcJ62GomPk
 
 # 2026-12-13
 matthew@matthewtodd.org ecdsa-sha2-nistp384 AAAAE2VjZHNhLXNoYTItbmlzdHAzODQAAAAIbmlzdHAzODQAAABhBNP/4epTCIdLgjwUpr0CSLXr+Y2tngq1jOaO8axoFN+GbltARtLhRUmvK/hzQjA6hAD9MGMZ1YVVFyvKB6J98PiPKpa1s+xjMknJd0HF6+C3qz6QjO7N0yiVjntVt90sxg==
