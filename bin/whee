@@ -7,7 +7,7 @@ calendar() {
   osascript -e "tell application \"Calendar\" to view calendar at date \"${d}\""
 }
 
-mode="w"
+mode="D"
 n=$(date -ju +%s)
 e=1802649600
 
