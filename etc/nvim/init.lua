@@ -60,6 +60,7 @@ vim.keymap.set('n', 'gD', vim.lsp.buf.declaration)
 vim.keymap.set('n', 'gi', picker("lsp_implementations"))
 vim.keymap.set('n', 'gr', picker("lsp_references"))
 vim.keymap.set('n', 'gy', picker("lsp_type_definitions"))
+vim.keymap.set('n', '-', '<Plug>(nvim-dir-up)')
 
 -- focal got me out of the habit -- but now my thumb hurts from holding nav layer
 vim.keymap.set({ 'n', 'i', 'v' }, '<Up>', '<Nop>')
