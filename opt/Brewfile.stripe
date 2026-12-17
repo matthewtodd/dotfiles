@@ -46,6 +46,7 @@ brew "tree"
 brew "vale"
 brew "watchman"
 brew "wget"
+brew "yq"
 
 cask "1password"
 cask "1password-cli"
