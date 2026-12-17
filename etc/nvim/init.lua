@@ -68,10 +68,6 @@ vim.keymap.set({ 'n', 'i', 'v' }, '<Left>', '<Nop>')
 vim.keymap.set({ 'n', 'i', 'v' }, '<Right>', '<Nop>')
 
 -- autocommands
-vim.api.nvim_create_autocmd({ 'BufEnter', 'CursorHold', 'CursorHoldI', 'FocusGained' }, {
-  command = 'checktime',
-})
-
 vim.api.nvim_create_autocmd('LspAttach', {
   callback = matthewtodd.on_lsp_attach,
 })
