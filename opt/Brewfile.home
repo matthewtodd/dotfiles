@@ -31,7 +31,6 @@ cask "1password-cli"
 cask "docker-desktop", greedy: true
 cask "ghostty", greedy: true
 cask "hammerspoon", greedy: true
-cask "handy", greedy: true
 cask "itouuuuuuuuu/tap/zmk-battery-bar", greedy: true
 cask "keepingyouawake", greedy: true
 cask "obsidian", greedy: true
