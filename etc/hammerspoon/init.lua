@@ -76,12 +76,12 @@ setmetatable(heights["Built-in Retina Display"], withDefault)
 spoons.use("WindowPlaces", {
   fn = function(divvy)
     divvy:addMode(
-      function(application, screen)
-        local config = applicationConfig[screen:name()][application:title()]
+      function(applicationTitle, screenName)
+        local config = applicationConfig[screenName][applicationTitle]
 
         return fnutils.map(config, function(rect)
           local x, y, w, h, position = table.unpack(rect)
-          return { x, y, w, heights[screen:name()][position] or h }
+          return { x, y, w, heights[screenName][position] or h }
         end)
       end
     )
